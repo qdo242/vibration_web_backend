@@ -15,7 +15,7 @@ import lombok.Data;
 public class VibrationData {
     @Id
     private String id;
-    private List<Map<String, Integer>> samples; // Trích xuất mảng [{z: 1}, {z: 2}]
+    private List<Map<String, Integer>> samples; // Chứa mảng [{z:...}, {z:...}]
     @Field("created_at")
     private Date createdAt;
 }
